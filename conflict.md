@@ -21,6 +21,6 @@ References
 
 Amundsen, F., and C. Hydén, ed. 1977. *Proceedings of the First Workshop on Traffic Conflicts*. Oslo, Norway: Institute of Transport Economics.
 
-Perkins, S. R., and J. I. Harris. 1967. “Criteria for Traffic Conflict Characteristics.” GMF 632. Warren, MI: General Motors Corp.
+Perkins, S. R., and J. I. Harris. 1967. “Criteria for Traffic Conflict Characteristics.” GMF 632. Warren, MI: General Motors Corp. <http://www.ictct.org/wp-content/uploads/Perkins_Harris_1967.pdf>.
 
 
