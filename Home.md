@@ -13,14 +13,10 @@ It is centered around the measures themselves, each as a wiki page, with the fol
 -   their application(s),
 -   the publications where the above is described.
 
-The first pages should be about [Traffic Conflicts](conflict) and [Time-to-Collision](ttc.md).
+The first pages are the following:
 
-Technical Details
------------------
-
-The source is written in markdown to be converted by [pandoc](http://johnmacfarlane.net/pandoc/) into different formats, primarily the [wiki](https://github.com/nsaunier/WikiSMoS/wiki) on this same project.
-
-The publications are stored in a main [bibtex file](smos.bib).
+-   [Traffic Conflicts](conflict)
+-   [Time-to-Collision](ttc)
 
 License
 -------
