@@ -13,7 +13,7 @@ It is centered around the measures themselves, each as a wiki page, with the fol
 -   their application(s),
 -   the publications where the above is described.
 
-The first pages should be about [Traffic Conflicts](conflict.md) and [Time-to-Collision](ttc.md).
+The first pages should be about [Traffic Conflicts](conflict) and [Time-to-Collision](ttc.md).
 
 Technical Details
 -----------------
@@ -26,3 +26,5 @@ License
 -------
 
 This work is meant to be collaborative and be expanded by others. This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.
+
+
