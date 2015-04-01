@@ -1,7 +1,7 @@
 Traffic Conflicts
 =================
 
-The traffic conflicts originate from work at the General Motors Laboratories in 1967 Perkins and Harris (1967).
+The traffic conflicts originate from work at the General Motors Laboratories in (Perkins and Harris 1967).
 
 Definition
 ----------
